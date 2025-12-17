@@ -263,7 +263,7 @@ function App() {
             
             {/* Decoración flotante mejorada */}
             <motion.div 
-              className="absolute -bottom-2 -right-2 sm:-bottom-4 sm:-right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md p-2 sm:p-4 rounded-lg sm:rounded-xl shadow-2xl border border-gray-100 dark:border-slate-700"
+              className="absolute bottom-0 right-0 sm:-bottom-4 sm:-right-4 translate-x-1/2 translate-y-1/2 sm:translate-x-0 sm:translate-y-0 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md p-2 sm:p-4 rounded-lg sm:rounded-xl shadow-2xl border border-gray-100 dark:border-slate-700 z-20"
               whileHover={{ scale: 1.05, rotate: 5 }}
               transition={{ type: "spring", stiffness: 300 }}
             >
